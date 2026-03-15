@@ -1,0 +1,51 @@
+[project]
+name = "mfp2sheets"
+version = "0.1.0"
+description = "Copy daily MyFitnessPal data to Google Sheets"
+readme = "README.md"
+requires-python = ">=3.14"
+license = "MIT"
+keywords = ["myfitnesspal"]
+authors = [
+    { name = "Harold Martin", email = "harold.martin@gmail.com" },
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Typing :: Typed",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "myfitnesspal>=2.1.2",
+    "pygsheets>=2.0.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/hbmartin/myfitnesspal-to-google-sheets/"
+"Bug Reports" = "https://github.com/hbmartin/myfitnesspal-to-google-sheets/issues"
+
+[project.scripts]
+mfp2sheets = "src.mfp_sheets:main"
+
+[build-system]
+requires = ["uv_build>=0.10.10,<0.11.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "src"
+module-root = ""
+
+[dependency-groups]
+dev = [
+    "lizard>=1.21.2",
+    "pyrefly>=0.56.0",
+    "pytest>=9.0.2",
+    "pytest-cov>=7.0.0",
+    "ruff>=0.15.6",
+    "ty>=0.0.23",
+]
