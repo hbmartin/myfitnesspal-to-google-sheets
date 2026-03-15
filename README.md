@@ -16,6 +16,23 @@ mfp2sheets <MFP username>
 
 You need to [authorise pygsheets](https://pygsheets.readthedocs.io/en/stable/authorization.html) and [authenticate python-myfitnesspal](https://github.com/coddingtonbear/python-myfitnesspal#authentication).
 
+The script opens the first worksheet in a spreadsheet named `MFP/<MFP username>`.
+It scans the first five rows for a header row whose first cell is `Date`, then appends one row per missing day after the last recorded date.
+
+Any columns labelled with the following names are filled automatically, ignoring case and any units or punctuation after the first word:
+
+* Date
+* Kilojoules (or Intake)
+* Exercise
+* Goal
+* Protein
+* Carbohydrates (or Carbs)
+* Fat
+* Sugar
+* Sodium
+* Weight
+* Notes
+
 ## Built With
 
 * [mypy](http://mypy-lang.org/)
