@@ -33,7 +33,7 @@ Homepage = "https://github.com/hbmartin/myfitnesspal-to-google-sheets/"
 mfp2sheets = "src.mfp_sheets:main"
 
 [build-system]
-requires = ["uv_build>=0.10.10,<0.11.0"]
+requires = ["uv_build>=0.10.10,<0.12.0"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
